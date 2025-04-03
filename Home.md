@@ -1,3 +1,5 @@
+**Authors:** Jedidiah Gambito
+
 Welcome to the NoteTakingApp wiki!
 
 
