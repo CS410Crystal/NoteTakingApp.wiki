@@ -1,3 +1,5 @@
+**Authors:** Jedidiah Gambito
+
 Cargo: the package manager designed for use with the Rust programming language
 
 Cloud-Based Storage: storage of files and information on remote servers that can be accessed via an internet connection
