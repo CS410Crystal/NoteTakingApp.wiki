@@ -1,3 +1,5 @@
+**Authors:** Jedidiah Gambito
+
 “2023 Work in America Survey: Workplaces as Engines of Psychological Health and Well-Being.” American Psychological Association, American Psychological Association, [www.apa.org/pubs/reports/work-in-america/2023-workplace-health-well-being](http://www.apa.org/pubs/reports/work-in-america/2023-workplace-health-well-being). Accessed 6 Nov. 2024.
 
 Grunschel, C., Patrzek, J., & Fries, S. (2013). Exploring reasons and consequences of academic procrastination: an interview study. European Journal of Psychology of Education, 28(3), 841-861. http://www.jstor.org/stable/23581525.
