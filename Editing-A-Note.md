@@ -40,6 +40,19 @@ Shown in figure 5, is the note 'Introduction to Ethics: Mod2' edited into 'Intro
 
 Figure 5: The 'Introduction to Ethics: Mod 2' note being successfully edited.
 
+## Adding Contents to the note
+
+To add content to the note, first the user has to open the note editor of the note they desire to add content to. Once the note editor is open, content can be added inside the large input field below the 'save note' button. (shown in figure 6)
+
+<img width="482" alt="figure6" src="https://github.com/user-attachments/assets/1a73a4cc-8f6f-4287-b0b9-5c269743dec6" />
+
+Figure 6: The input field for the contents of the note
+
+Once the user is done adding content into the note, changes will be saved upon clicking on the 'save note' button. (shown in figure 7)
+
+<img width="483" alt="figure7" src="https://github.com/user-attachments/assets/3a89fd7d-0598-41ce-b9be-a355d885c261" />
+
+Figure 7: The save note button
 
 
 
