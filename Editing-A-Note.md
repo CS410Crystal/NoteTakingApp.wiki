@@ -32,7 +32,7 @@ Once the title has been changed, the changes can be save upon clicking the 'save
 
 Figure 4: The save note button
 
-Upon successful saving of the note, green text will appear notifying the user that their changes have been saved. When the note editor is closed, the changes to the title will be reflected on the homepage. 
+Upon successful saving of the note, green text will appear notifying the user that their changes have been saved. When the note editor is closed, the changes to the title will be reflected on the homescreen. 
 
 Shown in figure 5, is the note 'Introduction to Ethics: Mod2' edited into 'Introduction to Ethics: Mod 2 Edited'
 
@@ -59,5 +59,19 @@ Upon successful saving of the note, green text will appear notifying the user th
 <img width="970" alt="figure8" src="https://github.com/user-attachments/assets/182c45b0-49eb-493e-8b59-cc91ea146e32" />
 
 Figure 8: The contents of the note being successfully edited
+
+## Delete a note
+
+To delete a note, the user must open the note editor of the note they wish to delete. Once the note editor is open. Notes can be delete by pressing the 'Delete note' button. (Shown in figure 9)
+
+<img width="483" alt="figure9" src="https://github.com/user-attachments/assets/98995ba8-5aa0-4520-9b29-b49e14399a9f" />
+
+Figure 9: The 'Delete Note' button
+
+Upon clicking the 'Delete Note' button, the Note Editor will be closed and the user will be sent back to the homescreen. On the homescreen, the user can notice that their note will be successfully deleted.
+
+<img width="1441" alt="figure10" src="https://github.com/user-attachments/assets/d9a41145-ce27-4ed5-b320-53ceba5150fd" />
+
+Figure 10: Successful deletion of the note, 'Introduction to Ethics: Mod 4'
 
 
