@@ -1,4 +1,4 @@
-**Authors:** Jedidiah Gambito
+**Authors:** Jedidiah Gambito, Mohammad Mazaher
 
 Cargo: the package manager designed for use with the Rust programming language
 
@@ -34,3 +34,29 @@ SQLite: embedded, server-less database management system
 Synchronization: referring to the matching, tracking, and updating of a user’s notes and data between the local system and the cloud
 
 Trade School: a school designed for a person to receive hands on training in a particular occupation, generally earning a certification in a particular field upon completion
+
+User Interface (UI): The part of the application users interact with, including buttons, text fields, and layout.
+
+User Experience (UX): The overall experience a user has when interacting with the application, focusing on ease of use and satisfaction.
+
+Front-End: The visual and interactive part of the app built with HTML, CSS, and JavaScript.
+
+Back-End: The behind-the-scenes logic and data-handling code, typically written in Rust for your project.
+
+Markdown: A lightweight language for formatting text, often used in GitHub wikis and documentation.
+
+GitHub Wiki: A documentation space in GitHub used to create project wikis like your user manual.
+
+Tauri: A framework used to build desktop applications with web technologies and Rust as the backend.
+
+Clipboard: A temporary storage area for copied or cut content before it is pasted elsewhere.
+
+Note Element: A visual block in your app that displays an individual note’s name, content, and time info.
+
+Real-Time Editing: The ability to make and see changes instantly as a user types in a note.
+
+Theme (Light/Dark Mode): A design setting that allows users to choose between light and dark visual styles.
+
+Modal: A popup window that overlays the main content, used for tasks like creating a new note or folder.
+
+Checkbox: A clickable box in the UI used to filter or toggle settings (e.g., sort alphabetically or by date).
