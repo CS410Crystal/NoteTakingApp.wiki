@@ -18,6 +18,7 @@ Alternatively, the user may select the "Cancel" option to cancel the creation of
 Following the user's submission of a name for the "new note", the user will be prompted whether they wish to "Create New Folder" to add the note to, add the note to an "Existing Folder", or leave as a standalone note by selecting the "Later" option (Figure 3).
 
 <img width="561" alt="image" src="https://github.com/user-attachments/assets/3ae029e1-2b53-421a-b30f-48bd3a182ef0" />
+
 Figure 3
 
 For further information, see "Edit Note" and "Create New Folder".
