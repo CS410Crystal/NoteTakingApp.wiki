@@ -18,6 +18,30 @@ The note editor is shown in figure 2
 
 Figure 2: The note editor
 
+## Changing the title of the note
+
+To change the title, the user must open the note editor of the note they desire to change the title of. Once the note editor is open, the user can change the note title with the 'Change Name' input field (shown in figure 3)
+
+<img width="482" alt="figure3" src="https://github.com/user-attachments/assets/2e26d23e-a408-4676-b23c-ecccbe3015d6" />
+
+Figure 3: Change Name input to change the title of the note
+
+Once the title has been changed, the changes can be save upon clicking the 'save note' button. (shown in figure 4)
+
+<img width="482" alt="figure4" src="https://github.com/user-attachments/assets/c6e80c36-bc9a-4545-b1a0-3c13afe601a8" />
+
+Figure 4: The save note button
+
+Upon successful saving of the note, green text will appear notifying the user that their changes have been saved. When the note editor is closed, the changes to the title will be reflected on the homepage. 
+
+Shown in figure 5, is the note 'Introduction to Ethics: Mod2' edited into 'Introduction to Ethics: Mod 2 Edited'
+
+<img width="962" alt="figure5" src="https://github.com/user-attachments/assets/dc75d3ac-c0fa-43ba-b1d9-e3f93b742ac2" />
+
+Figure 5: The 'Introduction to Ethics: Mod 2' note being successfully edited.
+
+
+
 
 
 
