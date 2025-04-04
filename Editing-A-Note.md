@@ -2,7 +2,7 @@
 
 Once a note has been created (see '`Create a Note`' on how to do that), notes may be edited. Users can edit the contents of the note and the title of the note.
 
-## Opening the Note Editor
+# Opening the Note Editor
 
 To open the note editor, first the user most click the desired note they wish to edit. (figure 1)
 
