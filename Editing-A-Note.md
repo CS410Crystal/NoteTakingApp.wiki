@@ -38,7 +38,7 @@ Shown in figure 5, is the note 'Introduction to Ethics: Mod2' edited into 'Intro
 
 <img width="962" alt="figure5" src="https://github.com/user-attachments/assets/dc75d3ac-c0fa-43ba-b1d9-e3f93b742ac2" />
 
-Figure 5: The 'Introduction to Ethics: Mod 2' note being successfully edited.
+Figure 5: The 'Introduction to Ethics: Mod 2' note title being successfully edited.
 
 ## Adding Contents to the note
 
@@ -54,7 +54,10 @@ Once the user is done adding content into the note, changes will be saved upon c
 
 Figure 7: The save note button
 
+Upon successful saving of the note, green text will appear notifying the user that their changes have been saved. The successful saving of the note content is reflected when upon opening the note again, the changes the user made will be saved. 
 
+<img width="970" alt="figure8" src="https://github.com/user-attachments/assets/182c45b0-49eb-493e-8b59-cc91ea146e32" />
 
+Figure 8: The contents of the note being successfully edited
 
 
