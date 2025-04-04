@@ -1,4 +1,5 @@
 Authors: **John Jarvis**
+
 To create a folder the user has one primary option from the main screen. If the user desires to create a new folder, he or she should select the option displayed in the image below (Figure 1).
 
 <img width="776" alt="image" src="https://github.com/user-attachments/assets/6822ba60-3e11-4e5e-8b6d-26aaa4359b70" />
