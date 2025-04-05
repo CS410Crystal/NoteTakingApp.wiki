@@ -23,6 +23,6 @@ Following the user's submission of a name for the "new note", the user will be p
 
 _Figure 3_
 
-For further information, see [Editing a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Editing-A-Note) and [Create a Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Folder).
+For further information, see [Editing a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Editing-A-Note) and [Create New Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-New-Folder).
 
 
