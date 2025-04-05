@@ -8,3 +8,4 @@
 * [Create a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Note)
 * [Create a Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Folder)
 * [Editing a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Editing-A-Note)
+* [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
