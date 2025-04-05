@@ -1,62 +1,61 @@
-**Authors:** Jedidiah Gambito, Mohammad Mazaher
+**Authors:** Jedidiah Gambito, Mohammad Mazaher, Tommy Loi
 
-Cargo: the package manager designed for use with the Rust programming language
+**Back-End:** The behind-the-scenes logic and data-handling code, typically written in Rust for your project.
 
-Cloud-Based Storage: storage of files and information on remote servers that can be accessed via an internet connection
+**Cargo:** The package manager designed for use with the Rust programming language
 
-CSS (Cascading Style Sheets): style sheet programming used for styling of a document
+**Checkbox:** A clickable box in the UI used to filter or toggle settings (e.g., sort alphabetically or by date).
 
-Database: an organized collection of information stored on a computer system
+**Clipboard:** A temporary storage area for copied or cut content before it is pasted elsewhere.
 
-Desktop Application: a software program/package designed to be installed on and run from a user’s device
+**Cloud-Based Storage:** Storage of files and information on remote servers that can be accessed via an internet connection
 
-Formatting: the visual appearance and layout of notes taken by the user
+**CSS (Cascading Style Sheets):** Style sheet programming used for styling of a document
 
-Hardware: physical components and accessories relating to computing. For the purpose of this documentation “hardware” primarily refers to common computer components (computer, server, mouse, keyboard, etc.)
+**Database:** An organized collection of information stored on a computer system
 
-Hierarchies: in this context, hierarchy refers to a ranking structure/system designed to organize data and documents categorically for a user’s ease of access
+**Desktop Application:** A software program/package designed to be installed on and run from a user’s device
 
-HTML (Hypertext Markup Language): a programming language used for formatting text to be visually appealing
+**Formatting:** The visual appearance and layout of notes taken by the user
 
-Import/Export: the transfer of data from another location to the local location, or from the local location to another location, respectively
-JavaScript: programming language used for making web pages interactive
+**Front-End:** The visual and interactive part of the app built with HTML, CSS, and JavaScript.
 
-Local Storage: storage of files and information on a user’s local device (i.e. a PC’s built-in hard drive and/or external hard drive)
+**GitHub Wiki:** A documentation space in GitHub used to create project wikis like your user manual.
 
-Note Manager: a term specific to this application (Crystal Clear) that refers to a portion of the software that will be designed to aid the user in note organization and searching
+**Hardware:** Physical components and accessories relating to computing. For the purpose of this documentation “hardware” primarily refers to common computer components (computer, server, mouse, keyboard, etc.)
 
-Prototype: an initial build representing most of the goals and features that will be in the final product. Meant primarily for testing purposes.
+****Hierarchies:**** In this context, hierarchy refers to a ranking structure/system designed to organize data and documents categorically for a user’s ease of access
 
-Rust: a modern systems programming language with focus on speed and safety
+**HTML (Hypertext Markup Language):** A programming language used for formatting text to be visually appealing
 
-SQLite: embedded, server-less database management system
+**Import/Export:** The transfer of data from another location to the local location, or from the local location to another location, respectively JavaScript: programming language used for making web pages interactive
 
-Synchronization: referring to the matching, tracking, and updating of a user’s notes and data between the local system and the cloud
+**Local Storage:** Storage of files and information on a user’s local device (i.e. a PC’s built-in hard drive and/or external hard drive)
 
-Trade School: a school designed for a person to receive hands on training in a particular occupation, generally earning a certification in a particular field upon completion
+**Markdown:** A lightweight language for formatting text, often used in GitHub wikis and documentation.
 
-User Interface (UI): The part of the application users interact with, including buttons, text fields, and layout.
+**Modal:** A popup window that overlays the main content, used for tasks like creating a new note or folder.
 
-User Experience (UX): The overall experience a user has when interacting with the application, focusing on ease of use and satisfaction.
+**Note Element:** A visual block in your app that displays an individual note’s name, content, and time info.
 
-Front-End: The visual and interactive part of the app built with HTML, CSS, and JavaScript.
+**Note Manager:** A term specific to this application (Crystal Clear) that refers to a portion of the software that will be designed to aid the user in note organization and searching
 
-Back-End: The behind-the-scenes logic and data-handling code, typically written in Rust for your project.
+**Prototype:** An initial build representing most of the goals and features that will be in the final product. Meant primarily for testing purposes.
 
-Markdown: A lightweight language for formatting text, often used in GitHub wikis and documentation.
+**Real-Time Editing:** The ability to make and see changes instantly as a user types in a note.
 
-GitHub Wiki: A documentation space in GitHub used to create project wikis like your user manual.
+**Rust:** A modern systems programming language with focus on speed and safety.
 
-Tauri: A framework used to build desktop applications with web technologies and Rust as the backend.
+**SQLite:** Embedded, server-less database management system
 
-Clipboard: A temporary storage area for copied or cut content before it is pasted elsewhere.
+**Synchronization:** Referring to the matching, tracking, and updating of a user’s notes and data between the local system and the cloud
 
-Note Element: A visual block in your app that displays an individual note’s name, content, and time info.
+**Tauri:** A framework used to build desktop applications with web technologies and Rust as the backend.
 
-Real-Time Editing: The ability to make and see changes instantly as a user types in a note.
+**Theme (Light/Dark Mode):** A design setting that allows users to choose between light and dark visual styles.
 
-Theme (Light/Dark Mode): A design setting that allows users to choose between light and dark visual styles.
+**Trade School:** A school designed for a person to receive hands on training in a particular occupation, generally earning a certification in a particular field upon completion
 
-Modal: A popup window that overlays the main content, used for tasks like creating a new note or folder.
+**User Experience (UX):** The overall experience a user has when interacting with the application, focusing on ease of use and satisfaction.
 
-Checkbox: A clickable box in the UI used to filter or toggle settings (e.g., sort alphabetically or by date).
+**User Interface (UI):** The part of the application users interact with, including buttons, text fields, and layout.
