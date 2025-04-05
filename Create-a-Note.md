@@ -1,4 +1,4 @@
-Authors: **John Jarvis**
+**Authors:** John Jarvis, Tommy Loi
 
 To create a note the user has one primary option from the main screen. If the user desires to create a new note, he or she should select the option displayed in the image below (Figure 1).
 
