@@ -1,4 +1,4 @@
-**Authors:** John Jarvis
+**Authors:** John Jarvis, Tommy Loi
 
 To create a new folder from the main screen, the user must follow these steps. Locate and select the "New Folder" icon as shown on the image below (Figure 1).
 
