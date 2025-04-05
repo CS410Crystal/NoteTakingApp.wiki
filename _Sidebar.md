@@ -5,7 +5,7 @@
 * [Table of Contents](https://github.com/CS410Crystal/NoteTakingApp/wiki/Table-of-Contents)
 
 **Process, Interface, and Task**
-* [Create a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Note)
-* [Create a Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Folder)
+* [Create New Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Note)
+* [Create New Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Folder)
 * [Editing a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Editing-A-Note)
 * [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
