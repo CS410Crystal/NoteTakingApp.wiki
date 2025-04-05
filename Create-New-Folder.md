@@ -7,7 +7,7 @@ To create a new folder from the main screen, the user must follow these steps. L
 Figure 1
 
 
-Then, the user will be prompted to enter a name of the new folder (Figure 2).
+Then, the user will be prompted to enter a name for the new folder (Figure 2).
 
 <img width="496" alt="image" src="https://github.com/user-attachments/assets/01352d27-eb34-4f4d-90ab-26182a8d0af4" />
 
