@@ -16,6 +16,6 @@
 
 [Create New Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-New-Folder)
 
-[Editing a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Editing-A-Note)
+[Edit a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Edit-A-Note)
 
 [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
