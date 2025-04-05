@@ -1,6 +1,6 @@
 **Authors:** Tommy Loi
 
-**Team Crystal's Crystal Note**
+**Crystal Note**
 
 [Home](https://github.com/CS410Crystal/NoteTakingApp/wiki)
 
