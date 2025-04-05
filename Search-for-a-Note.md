@@ -1,4 +1,4 @@
-Authors: **John Jarvis**
+**Authors:** John Jarvis
 
 There are two primary methods of locating a specific note.
 
