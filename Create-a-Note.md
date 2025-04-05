@@ -13,7 +13,7 @@ Then, the user will be prompted to enter a name of the new note (Figure 2).
 
 _Figure 2_
 
-The user may type in the desired name of the new note and select "Submit", which will save the note to the local SQLite database provided with the application. The note will also now be displayed on the main/home screen of the application.
+The user may type in the desired name of the new note and select "Submit", which will save the note to the local SQLite database provided with the application. The note will now be displayed on the main screen of the application.
 Alternatively, the user may select the "Cancel" option to cancel the creation of a new note.
 
 Following the user's submission of a name for the "new note", the user will be prompted whether they wish to "Create New Folder" to add the note to, add the note to an "Existing Folder", or leave as a standalone note by selecting the "Later" option (Figure 3).
