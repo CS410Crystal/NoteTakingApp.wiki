@@ -3,6 +3,7 @@
 * [References](https://github.com/CS410Crystal/NoteTakingApp/wiki/References)
 * [Glossary & Definitions](https://github.com/CS410Crystal/NoteTakingApp/wiki/Glossary-&-Definitions)
 * [Table of Contents](https://github.com/CS410Crystal/NoteTakingApp/wiki/Table-of-Contents)
+
 **Process, Interface, and Task**
 * [Create a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Note)
 * [Create a Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-a-Folder)
