@@ -1,6 +1,6 @@
 **Authors:** Jedidiah Gambito, John Jarvis, Tommy Loi
 
-Welcome to the Crystal Note Wiki!
+**Welcome to the Crystal Note Wiki!**
 
 
 Our application is designed with the student in mind. Taking notes is an important task for students, as well as entrepreneurs. One of the primary issues our application seeks to address is the lack of a consolidated application specifically for note-taking.
