@@ -7,7 +7,7 @@ Locate and select the "New Note" icon as shown on the image below (Figure 1).
 
 _Figure 1_
 
-Then, the user will be prompted to enter a name of the new note (Figure 2).
+Then, the user will be prompted to enter a name for the new note (Figure 2).
 
 ![image](https://github.com/user-attachments/assets/bcad5f59-8b2d-4faa-8dec-3b4445e74ab5)
 
