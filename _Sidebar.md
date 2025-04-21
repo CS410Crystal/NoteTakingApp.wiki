@@ -10,3 +10,4 @@
 * [Edit a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Edit-A-Note)
 * [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
 * [Import](https://github.com/CS410Crystal/NoteTakingApp/wiki/Import)
+* [Export](https://github.com/CS410Crystal/NoteTakingApp/wiki/Export)
