@@ -9,5 +9,5 @@ Click on the checkboxes of existing notes to add to the folder. Then click save 
 After exiting with the Close Edit Button, Click on the folder itself to filter notes not in the folder.
 ![note_taking_app_q7kHEW9fna](https://github.com/user-attachments/assets/972768c6-ea67-4c41-b96e-a7830d26c2f2)
 
-Filtering is visible when you enter the Notes tab. Click on the X to exit filter.
+Filtering is visible when you enter the Notes tab. Click on the X at the right of the banner to exit filter.
 ![note_taking_app_APkCuWb9w1](https://github.com/user-attachments/assets/ef0e58d1-3e50-4e56-bec4-e7c7577f8d18)
