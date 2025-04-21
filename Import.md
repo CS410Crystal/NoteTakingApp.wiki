@@ -8,3 +8,9 @@ To access this feature, the user must select the file menu icon in the top left 
 
 _Figure 1_
 
+The file menu will be displayed, and the import feature is the first option (Figure 2).
+
+<img width="796" alt="image" src="https://github.com/user-attachments/assets/d539482f-7d89-4007-8b23-f79afd2df80b" />
+
+_Figure 2_
+
