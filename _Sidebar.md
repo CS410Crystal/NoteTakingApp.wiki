@@ -7,6 +7,7 @@
 **Process, Interface, and Task**
 * [Create New Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-New-Note)
 * [Create New Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-New-Folder)
+* [Edit Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Edit-a-Folder)
 * [Edit a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Edit-A-Note)
 * [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
 * [Import](https://github.com/CS410Crystal/NoteTakingApp/wiki/Import)
