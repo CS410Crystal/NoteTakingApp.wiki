@@ -14,3 +14,20 @@ The file menu will be displayed, and the import feature is the first option (Fig
 
 _Figure 2_
 
+Upon selection of "Import" the user's current directory is displayed (Figure 3).
+
+<img width="1076" alt="image" src="https://github.com/user-attachments/assets/a6bd62c6-48ac-4011-a252-c16bb5f3ddf6" />
+
+_Figure 3_
+
+The user should navigate through their directory, and select the item that they wish to upload.
+
+Matthew:
+This is as far as I could get (might be because I'm on Mac) but I couldn't actually import a file. A couple other topics you could probably fill out better than me:
+
+what types of files does it accept?
+
+where do they appear once they're imported? (notes page I'm guessing)
+
+can you currently import an entire folder? (don't think so)
+
