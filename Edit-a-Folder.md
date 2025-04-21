@@ -1,6 +1,6 @@
 **Authors:** Jedidiah Gambito
 
-To edit an existing folder, locate the "Edit" button by hovering over the folder.
+To edit an existing folder, locate and click on the "Edit" button by hovering over the folder.
 ![note_taking_app_FeZVgxsuHD](https://github.com/user-attachments/assets/b2d89102-1985-423b-94bd-e251df794183)
 
 Click on the checkboxes of existing notes to add to the folder. Then click save when finished.
