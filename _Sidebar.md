@@ -9,4 +9,4 @@
 * [Create New Folder](https://github.com/CS410Crystal/NoteTakingApp/wiki/Create-New-Folder)
 * [Edit a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Edit-A-Note)
 * [Search for a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Search-for-a-Note)
-* [Import a Note](https://github.com/CS410Crystal/NoteTakingApp/wiki/Import-a-Note)
+* [Import](https://github.com/CS410Crystal/NoteTakingApp/wiki/Import)
