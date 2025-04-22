@@ -1,4 +1,4 @@
-**Authors:** John Jarvis
+**Authors:** John Jarvis, Matthew Maisonave
 
 The purpose of this feature is to allow the user to import pre-existing files, in various formats, into the database contained in this application.
 
@@ -22,12 +22,10 @@ _Figure 3_
 
 The user should navigate through their directory, and select the item that they wish to upload.
 
-Matthew:
-This is as far as I could get (might be because I'm on Mac) but I couldn't actually import a file. A couple other topics you could probably fill out better than me:
 
-what types of files does it accept?
+The application accepts the following file types: .txt, .md, .doc, and .pdf
 
-where do they appear once they're imported? (notes page I'm guessing)
+The selected file will then appear as a note on the home screen.
 
-can you currently import an entire folder? (don't think so)
+Note: This function only supports single-file imports, not multi-file (bulk) imports.
 
